@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GetVision — Um novo olhar para a gestão da sua ótica</title>
+  <meta name="description" content="GetVision é o sistema de gestão para óticas: clientes, receitas, orçamentos, vendas e produtos em um só lugar. Teste grátis por 7 dias." />
+  <!-- Endereço do sistema GetVision (ex.: https://app.getvision.com.br). Vazio = mesmo domínio da landing. -->
+  <meta name="app-url" content="" />
+  <link rel="icon" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#topo" class="nav-logo" aria-label="GetVision — início"><img src="img/logo.webp" alt="GetVision by i-Lab" width="167" height="33" /></a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="#recursos">Recursos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#plano">Plano</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="/login" class="link-login">Entrar</a>
+        <a href="/register" class="btn btn-primary btn-sm magnetic">Testar grátis</a>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span><span class="blob blob-2"></span><span class="blob blob-3"></span>
+        <div class="grid-lines"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="pill reveal"><span class="pill-dot"></span> Sistema de gestão feito para óticas</span>
+          <h1 class="hero-title">
+            <span class="line"><span class="word">Um novo olhar</span></span>
+            <span class="line"><span class="word">para a gestão</span></span>
+            <span class="line"><span class="word">da sua <em class="shine">ótica</em>.</span></span>
+          </h1>
+          <p class="hero-sub reveal" style="--d:.5s">Clientes, receitas, orçamentos e vendas conectados em um só lugar. Menos papel e planilha, mais tempo para cuidar de cada olhar.</p>
+          <div class="hero-actions reveal" style="--d:.65s">
+            <a href="/register" class="btn btn-primary btn-lg magnetic">Começar 7 dias grátis <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#recursos" class="btn btn-ghost btn-lg">Ver recursos</a>
+          </div>
+          <ul class="hero-checks reveal" style="--d:.8s">
+            <li>Sem cartão para testar</li>
+            <li>Cartão ou Pix</li>
+            <li>Cancele quando quiser</li>
+          </ul>
+        </div>
+
+        <!-- Mockup do sistema -->
+        <div class="hero-visual reveal" style="--d:.3s">
+          <div class="eye-orbit" aria-hidden="true">
+            <svg class="eye" viewBox="0 0 120 70">
+              <path class="eye-lid" d="M6 35 C 30 4, 90 4, 114 35 C 90 66, 30 66, 6 35 Z" />
+              <g class="eye-pupil"><circle cx="60" cy="35" r="16" class="iris"/><circle cx="66" cy="29" r="5" class="glint"/></g>
+            </svg>
+          </div>
+
+          <div class="mockup tilt" data-tilt>
+            <div class="mock-bar"><span></span><span></span><span></span><div class="mock-url">getvision · Dashboard</div></div>
+            <div class="mock-body">
+              <aside class="mock-side">
+                <img src="img/logo.webp" alt="" />
+                <i class="active">Dashboard</i><i>Clientes</i><i>Receitas</i><i>Orçamentos</i><i>Vendas</i><i>Produtos</i>
+              </aside>
+              <div class="mock-main">
+                <div class="mock-head"><b>Bom dia! 👋</b><small>Exemplo ilustrativo</small></div>
+                <div class="mock-kpis">
+                  <div class="kpi"><small>Vendas do mês</small><strong>R$ <span data-count="18450" data-format="money">0</span></strong><em class="up">▲ 12%</em></div>
+                  <div class="kpi"><small>Orçamentos</small><strong data-count="46">0</strong><em class="up">▲ 8</em></div>
+                  <div class="kpi"><small>Receitas</small><strong data-count="128">0</strong><em>este mês</em></div>
+                </div>
+                <div class="mock-chart">
+                  <div class="bars">
+                    <span style="--h:38%"></span><span style="--h:55%"></span><span style="--h:46%"></span><span style="--h:70%"></span><span style="--h:62%"></span><span style="--h:84%"></span><span style="--h:76%"></span><span style="--h:95%"></span>
+                  </div>
+                  <svg class="spark" viewBox="0 0 300 100" preserveAspectRatio="none"><path d="M0 80 L40 62 L80 70 L120 44 L160 52 L200 28 L240 36 L300 10"/></svg>
+                </div>
+                <div class="mock-list">
+                  <div class="row"><span class="av">AM</span><p>Ana M. <small>Receita · Multifocal</small></p><em class="tag ok">Entregue</em></div>
+                  <div class="row"><span class="av b">CS</span><p>Carlos S. <small>Orçamento · Armação + lentes</small></p><em class="tag wait">Aguardando</em></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card fc-1"><span class="fc-ico">👓</span><div><b>Receita salva</b><small>OD −1,25 · OE −1,00</small></div></div>
+          <div class="float-card fc-2"><span class="fc-ico green">✓</span><div><b>Venda concluída</b><small>Pix recebido</small></div></div>
+        </div>
+      </div>
+
+      <a href="#marquee" class="scroll-cue" aria-label="Rolar para baixo"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" id="marquee" aria-label="O que a GetVision organiza">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Clientes</span><i>◉</i><span>Receitas</span><i>◉</i><span>Orçamentos</span><i>◉</i><span>Vendas</span><i>◉</i><span>Produtos</span><i>◉</i><span>Vendedores</span><i>◉</i><span>Dashboard</span><i>◉</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Clientes</span><i>◉</i><span>Receitas</span><i>◉</i><span>Orçamentos</span><i>◉</i><span>Vendas</span><i>◉</i><span>Produtos</span><i>◉</i><span>Vendedores</span><i>◉</i><span>Dashboard</span><i>◉</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">Recursos</span>
+          <h2 class="reveal" style="--d:.1s">Tudo o que a sua ótica precisa,<br /><span class="grad">sem complicação.</span></h2>
+          <p class="reveal" style="--d:.2s">Do primeiro atendimento à entrega dos óculos, cada etapa fica registrada e fácil de encontrar.</p>
+        </div>
+
+        <div class="features">
+          <article class="feature reveal" style="--d:0s">
+            <div class="f-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11a3 3 0 1 0 0-6M22 21c0-3-2-5-5-5.5"/></svg></div>
+            <h3>Clientes</h3>
+            <p>Cadastro completo com histórico de compras, receitas e contato, tudo na ficha do cliente.</p>
+          </article>
+          <article class="feature reveal" style="--d:.08s">
+            <div class="f-ico"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="14" r="4"/><circle cx="17.5" cy="14" r="4"/><path d="M10.5 14h3M2.5 14 4 6h2M21.5 14 20 6h-2"/></svg></div>
+            <h3>Receitas</h3>
+            <p>Registre grau, eixo, adição e DNP de cada olho. Consulte receitas antigas em segundos.</p>
+          </article>
+          <article class="feature reveal" style="--d:.16s">
+            <div class="f-ico"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h5"/></svg></div>
+            <h3>Orçamentos</h3>
+            <p>Monte orçamentos de armação e lentes na hora e transforme em venda com um clique.</p>
+          </article>
+          <article class="feature reveal" style="--d:.24s">
+            <div class="f-ico"><svg viewBox="0 0 24 24"><path d="M3 3h2l2.5 12h11L21 7H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg></div>
+            <h3>Vendas</h3>
+            <p>Acompanhe cada venda, a forma de pagamento e o vendedor responsável.</p>
+          </article>
+          <article class="feature reveal" style="--d:.32s">
+            <div class="f-ico"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+            <h3>Produtos</h3>
+            <p>Armações, lentes e acessórios organizados, com preço e informações sempre à mão.</p>
+          </article>
+          <article class="feature reveal" style="--d:.4s">
+            <div class="f-ico"><svg viewBox="0 0 24 24"><path d="M3 21V10M9 21V4M15 21v-8M21 21V7"/></svg></div>
+            <h3>Dashboard</h3>
+            <p>Visão rápida do mês: vendas, orçamentos e receitas para decidir com dados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWCASE com foto -->
+    <section class="section showcase">
+      <div class="container showcase-inner">
+        <div class="showcase-photo reveal-mask">
+          <img src="img/otica.webp" alt="Consultora ajudando uma cliente sorridente a escolher óculos em uma ótica" loading="lazy" width="1024" height="1536" data-parallax="0.08" />
+          <div class="photo-badge"><span>👁</span> Feito para a sua ótica</div>
+        </div>
+        <div class="showcase-copy">
+          <span class="eyebrow reveal">Mais tempo para o que importa</span>
+          <h2 class="reveal" style="--d:.1s">Seu foco nas pessoas.<br /><span class="grad">A gestão com a gente.</span></h2>
+          <p class="reveal" style="--d:.2s">Enquanto você atende, a GetVision guarda tudo no lugar certo. Quando o cliente volta, a receita e o histórico já estão ali — sem procurar papel na gaveta.</p>
+          <ul class="ticks">
+            <li class="reveal" style="--d:.25s"><b>Atendimento mais rápido</b> com a ficha do cliente na tela.</li>
+            <li class="reveal" style="--d:.32s"><b>Nada se perde:</b> receitas, orçamentos e vendas conectados.</li>
+            <li class="reveal" style="--d:.39s"><b>Na nuvem:</b> acesse do computador da loja ou de onde estiver.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section steps-section" id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">Como funciona</span>
+          <h2 class="reveal" style="--d:.1s">Comece hoje, em <span class="grad">três passos.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="steps-line" aria-hidden="true"><span></span></div>
+          <div class="step reveal" style="--d:0s"><span class="step-n">1</span><h3>Cadastre sua ótica</h3><p>Crie a conta em poucos minutos e ganhe 7 dias para testar tudo.</p></div>
+          <div class="step reveal" style="--d:.15s"><span class="step-n">2</span><h3>Organize clientes e produtos</h3><p>Cadastre clientes, receitas, produtos e a sua equipe de vendedores.</p></div>
+          <div class="step reveal" style="--d:.3s"><span class="step-n">3</span><h3>Venda e acompanhe</h3><p>Faça orçamentos, feche vendas e veja os resultados no dashboard.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANO -->
+    <section class="section pricing" id="plano">
+      <div class="container pricing-inner">
+        <div class="pricing-copy">
+          <span class="eyebrow reveal">Plano</span>
+          <h2 class="reveal" style="--d:.1s">Um plano só,<br /><span class="grad">com tudo incluído.</span></h2>
+          <p class="reveal" style="--d:.2s">Sem módulos escondidos nem surpresas. Teste por 7 dias e assine só se fizer sentido para a sua ótica.</p>
+        </div>
+        <div class="price-card reveal" style="--d:.15s" data-tilt>
+          <div class="price-glow" aria-hidden="true"></div>
+          <span class="price-tag">7 dias grátis</span>
+          <h3>Plano Único</h3>
+          <p class="price-desc">Todas as funcionalidades da GetVision para a sua ótica.</p>
+          <div class="price"><small>R$</small><strong>79,90</strong><span>/mês</span></div>
+          <ul>
+            <li>Clientes e receitas</li>
+            <li>Orçamentos e vendas</li>
+            <li>Produtos e vendedores</li>
+            <li>Cobrança mensal no cartão ou Pix</li>
+          </ul>
+          <a href="/register" class="btn btn-primary btn-lg btn-block magnetic">Começar teste grátis</a>
+          <small class="price-note">Sem fidelidade. Cancele quando quiser.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="duvidas">
+      <div class="container faq-inner">
+        <div class="section-head left">
+          <span class="eyebrow reveal">Dúvidas</span>
+          <h2 class="reveal" style="--d:.1s">Perguntas <span class="grad">frequentes</span></h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary>Preciso instalar alguma coisa?</summary><div><p>Não. A GetVision funciona no navegador: basta entrar com seu e-mail e senha, do computador da loja ou de outro lugar.</p></div></details>
+          <details class="reveal" style="--d:.05s"><summary>Como funciona o teste grátis?</summary><div><p>Ao cadastrar sua ótica você usa todas as funcionalidades por 7 dias. Depois, é só assinar pelo menu Assinaturas para continuar.</p></div></details>
+          <details class="reveal" style="--d:.1s"><summary>Quais formas de pagamento são aceitas?</summary><div><p>A assinatura é mensal e pode ser paga no cartão de crédito ou via Pix.</p></div></details>
+          <details class="reveal" style="--d:.15s"><summary>Posso cancelar quando quiser?</summary><div><p>Sim. Não há fidelidade. Ao cancelar, você continua usando até o fim do período já pago.</p></div></details>
+          <details class="reveal" style="--d:.2s"><summary>Minha equipe pode usar também?</summary><div><p>Sim. Você cadastra seus vendedores e acompanha as vendas de cada um.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h2>Pronto para enxergar sua ótica<br />com mais clareza?</h2>
+          <p>Crie sua conta agora e teste a GetVision por 7 dias, sem compromisso.</p>
+          <a href="/register" class="btn btn-light btn-lg magnetic">Cadastrar minha ótica <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="img/logo.webp" alt="GetVision by i-Lab" width="140" height="28" />
+      <p>Um novo olhar para a gestão da sua ótica.</p>
+      <small>© <span id="year"></span> GetVision · i-Lab</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
